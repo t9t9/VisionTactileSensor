@@ -1,0 +1,13 @@
+# VisionTactileSensor
+
+[English](README.en.md)
+
+## 단일 RGB 영상 기반 3D 손–물체 상호작용 분석 및 촉각 센싱 추정
+
+VisionTactileSensor는 일반 RGB 영상에서 사람의 손과 물체 간의 상호작용을 분석하고, 3D 공간에서 동작을 재구성하여 손에 발생하는 접촉력과 촉각 압력 분포를 추정하는 컴퓨터 비전 기반 연구 프로젝트입니다.
+
+실제 촉각 센서 장갑을 착용하지 않은 상태에서도 영상 속 손의 움직임, 물체의 형상, 접촉 위치 및 가정한 물리적 특성을 이용하여 가상의 촉각 센서 데이터를 생성하는 것을 목표로 합니다.
+
+[![통합 분석 영상](media/preview.jpg)](media/desk_pov_20s_analysis_en.mp4)
+
+[통합 분석 영상 보기](media/desk_pov_20s_analysis_en.mp4)
