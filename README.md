@@ -3,21 +3,21 @@ VisionTactileSensor - From RGB Video to 3D Hand-Object Interaction and Tactile F
 
 [English](README.en.md)
 
-### [▶ 책상 위 물체 조작 V2 · 30초](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
+### 책상 위 물체 조작 V2 · 30초
 
-[![책상 위 물체 조작 V2 · 30초](media/desk-v2-full.webp)](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
+https://github.com/user-attachments/assets/79cdf09d-0e4f-4853-8cdb-0c7813044899
 
 [원본 MP4](media/desk_pov_v2_analysis_en.mp4)
 
-### [▶ 크림과 장갑 · 20초](https://t9t9.github.io/VisionTactileSensor/#cream-full)
+### 크림과 장갑 · 20초
 
-[![크림과 장갑 · 20초](media/cream-full.webp)](https://t9t9.github.io/VisionTactileSensor/#cream-full)
+https://github.com/user-attachments/assets/5378804b-f110-48d6-8394-41c3d59249d8
 
 [원본 MP4](media/desk_pov_20s_analysis_en.mp4)
 
-### [▶ 3D 트래킹 및 통합 분석 영상](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+### 3D 트래킹 및 통합 분석 영상
 
-[![3D 트래킹 및 통합 분석 영상](media/tissue-full.webp)](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+https://github.com/user-attachments/assets/5aad5211-7039-4837-aaa0-1ee1e482759a
 
 [원본 MP4](media/tracking_analysis_en.mp4)
 

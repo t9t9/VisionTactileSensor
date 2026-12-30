@@ -2,21 +2,21 @@
 
 [한국어](README.md)
 
-### [▶ Desk objects V2 · 30 s](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
+### Desk objects V2 · 30 s
 
-[![Desk objects V2 · 30 s](media/desk-v2-full.webp)](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
+https://github.com/user-attachments/assets/79cdf09d-0e4f-4853-8cdb-0c7813044899
 
 [Original MP4](media/desk_pov_v2_analysis_en.mp4)
 
-### [▶ Cream and glove · 20 s](https://t9t9.github.io/VisionTactileSensor/#cream-full)
+### Cream and glove · 20 s
 
-[![Cream and glove · 20 s](media/cream-full.webp)](https://t9t9.github.io/VisionTactileSensor/#cream-full)
+https://github.com/user-attachments/assets/5378804b-f110-48d6-8394-41c3d59249d8
 
 [Original MP4](media/desk_pov_20s_analysis_en.mp4)
 
-### [▶ 3D Tracking and Integrated Analysis](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+### 3D Tracking and Integrated Analysis
 
-[![3D Tracking and Integrated Analysis](media/tissue-full.webp)](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+https://github.com/user-attachments/assets/5aad5211-7039-4837-aaa0-1ee1e482759a
 
 [Original MP4](media/tracking_analysis_en.mp4)
 
