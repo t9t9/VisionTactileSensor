@@ -2,17 +2,23 @@
 
 [한국어](README.md)
 
-### [▶ Desk objects V2 · 30 s](media/desk_pov_v2_analysis_en.mp4)
+### [▶ Desk objects V2 · 30 s](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
 
-[![Desk objects V2 · 30 s](media/desk-02.gif)](media/desk_pov_v2_analysis_en.mp4)
+[![Desk objects V2 · 30 s](media/desk-v2-full.webp)](https://t9t9.github.io/VisionTactileSensor/#desk-v2-full)
 
-### [▶ Cream and glove · 20 s](media/desk_pov_20s_analysis_en.mp4)
+[Original MP4](media/desk_pov_v2_analysis_en.mp4)
 
-[![Cream and glove · 20 s](media/desk-03.gif)](media/desk_pov_20s_analysis_en.mp4)
+### [▶ Cream and glove · 20 s](https://t9t9.github.io/VisionTactileSensor/#cream-full)
 
-### [▶ 3D Tracking and Integrated Analysis](media/tracking_analysis_en.mp4)
+[![Cream and glove · 20 s](media/cream-full.webp)](https://t9t9.github.io/VisionTactileSensor/#cream-full)
 
-[![3D Tracking and Integrated Analysis](media/tissue.gif)](media/tracking_analysis_en.mp4)
+[Original MP4](media/desk_pov_20s_analysis_en.mp4)
+
+### [▶ 3D Tracking and Integrated Analysis](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+
+[![3D Tracking and Integrated Analysis](media/tissue-full.webp)](https://t9t9.github.io/VisionTactileSensor/#tissue-full)
+
+[Original MP4](media/tracking_analysis_en.mp4)
 
 ## 3D Hand–Object Interaction Analysis and Tactile Sensing Estimation from Monocular RGB Video
 
