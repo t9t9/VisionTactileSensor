@@ -1,4 +1,4 @@
-# VisionTactileSensor
+# VisionTactileSensor — From RGB Video to 3D Hand-Object Interaction and Tactile Force Estimation
 
 [한국어](README.md)
 
