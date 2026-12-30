@@ -1,4 +1,5 @@
-# VisionTactileSensor — From RGB Video to 3D Hand-Object Interaction and Tactile Force Estimation
+# 시각 기반 촉각 센서 - RGB 영상으로부터의 3D 손-물체 상호작용 및 촉각적 힘 추정
+# VisionTactileSensor - From RGB Video to 3D Hand-Object Interaction and Tactile Force Estimation
 
 [English](README.en.md)
 
