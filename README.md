@@ -2,10 +2,6 @@
 
 [English](README.en.md)
 
-### [▶ 책상 위 물체 조작 · 30초](media/desk_pov_analysis_en.mp4)
-
-[![책상 위 물체 조작 · 30초](media/desk-01.gif)](media/desk_pov_analysis_en.mp4)
-
 ### [▶ 책상 위 물체 조작 V2 · 30초](media/desk_pov_v2_analysis_en.mp4)
 
 [![책상 위 물체 조작 V2 · 30초](media/desk-02.gif)](media/desk_pov_v2_analysis_en.mp4)
@@ -13,6 +9,10 @@
 ### [▶ 크림과 장갑 · 20초](media/desk_pov_20s_analysis_en.mp4)
 
 [![크림과 장갑 · 20초](media/desk-03.gif)](media/desk_pov_20s_analysis_en.mp4)
+
+### [▶ 3D 트래킹 및 통합 분석 영상](media/tracking_analysis_en.mp4)
+
+[![3D 트래킹 및 통합 분석 영상](media/tissue.gif)](media/tracking_analysis_en.mp4)
 
 ## 단일 RGB 영상 기반 3D 손–물체 상호작용 분석 및 촉각 센싱 추정
 

@@ -2,10 +2,6 @@
 
 [한국어](README.md)
 
-### [▶ Desk objects · 30 s](media/desk_pov_analysis_en.mp4)
-
-[![Desk objects · 30 s](media/desk-01.gif)](media/desk_pov_analysis_en.mp4)
-
 ### [▶ Desk objects V2 · 30 s](media/desk_pov_v2_analysis_en.mp4)
 
 [![Desk objects V2 · 30 s](media/desk-02.gif)](media/desk_pov_v2_analysis_en.mp4)
@@ -13,6 +9,10 @@
 ### [▶ Cream and glove · 20 s](media/desk_pov_20s_analysis_en.mp4)
 
 [![Cream and glove · 20 s](media/desk-03.gif)](media/desk_pov_20s_analysis_en.mp4)
+
+### [▶ 3D Tracking and Integrated Analysis](media/tracking_analysis_en.mp4)
+
+[![3D Tracking and Integrated Analysis](media/tissue.gif)](media/tracking_analysis_en.mp4)
 
 ## 3D Hand–Object Interaction Analysis and Tactile Sensing Estimation from Monocular RGB Video
 
